@@ -1,0 +1,1073 @@
+[
+  {
+    "gameId": 1,
+    "groups": [
+      {
+        "theme": "Colori",
+        "words": ["ROSSO", "BLU", "VERDE", "GIALLO"]
+      },
+      {
+        "theme": "Animali",
+        "words": ["GATTO", "CANE", "LUPO", "ORSO"]
+      },
+      {
+        "theme": "Mesi",
+        "words": ["GENNAIO", "APRILE", "LUGLIO", "OTTOBRE"]
+      },
+      {
+        "theme": "Frutti",
+        "words": ["MELA", "PERA", "UVA", "PESCA"]
+      }
+    ]
+  },
+  {
+    "gameId": 2,
+    "groups": [
+      {
+        "theme": "Pianeti",
+        "words": ["MARTE", "VENERE", "GIOVE", "SATURNO"]
+      },
+      {
+        "theme": "Parti del corpo",
+        "words": ["MANO", "PIEDE", "OCCHIO", "NASO"]
+      },
+      {
+        "theme": "Bevande",
+        "words": ["ACQUA", "TÈ", "LATTE", "SUCCO"]
+      },
+      {
+        "theme": "Veicoli",
+        "words": ["AUTO", "TRENO", "NAVE", "BICI"]
+      }
+    ]
+  },
+  {
+    "gameId": 3,
+    "groups": [
+      {
+        "theme": "Capitali europee",
+        "words": ["ROMA", "PARIGI", "MADRID", "ATENE"]
+      },
+      {
+        "theme": "Fiori",
+        "words": ["ROSA", "TULIPANO", "LILIA", "VIOLA"]
+      },
+      {
+        "theme": "Strumenti musicali",
+        "words": ["PIANO", "VIOLINO", "FLAUTO", "TROMBA"]
+      },
+      {
+        "theme": "Sport",
+        "words": ["CALCIO", "TENNIS", "RUGBY", "NUOTO"]
+      }
+    ]
+  },
+  {
+    "gameId": 4,
+    "groups": [
+      {
+        "theme": "Tipi di pasta",
+        "words": ["PENNE", "FUSILLI", "RAVIOLI", "GNOCCHI"]
+      },
+      {
+        "theme": "Cose che brillano",
+        "words": ["SOLE", "STELLA", "DIAMANTE", "SPECCHIO"]
+      },
+      {
+        "theme": "Elementi del mare",
+        "words": ["ONDA", "SCOGLIO", "FARO", "PORTO"]
+      },
+      {
+        "theme": "Stanze della casa",
+        "words": ["CUCINA", "SALOTTO", "BAGNO", "SOFFITTA"]
+      }
+    ]
+  },
+  {
+    "gameId": 5,
+    "groups": [
+      {
+        "theme": "Professioni",
+        "words": ["MEDICO", "CUOCO", "PITTORE", "AVVOCATO"]
+      },
+      {
+        "theme": "Metalli",
+        "words": ["ORO", "ARGENTO", "RAME", "FERRO"]
+      },
+      {
+        "theme": "Dolci",
+        "words": ["TORTA", "BISCOTTO", "GELATO", "CANNOLO"]
+      },
+      {
+        "theme": "Verbi di movimento",
+        "words": ["ANDARE", "CORRERE", "SALTARE", "VOLARE"]
+      }
+    ]
+  },
+  {
+    "gameId": 6,
+    "groups": [
+      {
+        "theme": "Parole che indicano un istituto o un elemento geografico",
+        "words": ["BANCA", "SPORTELLO", "CONTO", "FILIALE"]
+      },
+      {
+        "theme": "Parole che possono riferirsi al cielo o alla decorazione",
+        "words": ["STELLA", "COMETA", "LUNA", "SOLE"]
+      },
+      {
+        "theme": "Parole che possono essere parti del corpo o oggetti",
+        "words": ["LINGUA", "BRACCIO", "COLLO", "SPALLA"]
+      },
+      {
+        "theme": "Parole che possono essere fisiche o economiche",
+        "words": ["BOLLA", "CROLLO", "SCAMBIO", "VALORE"]
+      }
+    ]
+  },
+  {
+    "gameId": 7,
+    "groups": [
+      {
+        "theme": "Parole che possono indicare un mobile o un'istituzione",
+        "words": ["BANCO", "SEDE", "FILIALE", "CASSA"]
+      },
+      {
+        "theme": "Parole che possono essere naturali o informatiche",
+        "words": ["RETE", "NODO", "NUVOLA", "PORTALE"]
+      },
+      {
+        "theme": "Parole che possono essere musicali o meccaniche",
+        "words": ["CHIAVE", "CORDA", "SCALA", "TEMPO"]
+      },
+      {
+        "theme": "Parole che possono essere sportive o politiche",
+        "words": ["CAMPO", "PARTITA", "LISTA", "PALO"]
+      }
+    ]
+  },
+  {
+    "gameId": 8,
+    "groups": [
+      {
+        "theme": "Parole che possono essere di carta o digitali",
+        "words": ["FOGLIO", "CARTELLA", "BLOCCO", "NOTA"]
+      },
+      {
+        "theme": "Parole che possono essere del corpo o di un oggetto",
+        "words": ["TESTA", "GAMBA", "PIEDE", "BOCCA"]
+      },
+      {
+        "theme": "Parole che possono essere naturali o economiche",
+        "words": ["CORRENTE", "FLUSSO", "ONDA", "SCARICA"]
+      },
+      {
+        "theme": "Parole che possono essere da cucina o da officina",
+        "words": ["FORCHETTA", "COLTELLO", "PINZA", "TAGLIO"]
+      }
+    ]
+  },
+  {
+    "gameId": 9,
+    "groups": [
+      {
+        "theme": "Parole che possono essere del teatro o della vita quotidiana",
+        "words": ["SCENA", "ATTO", "COMPARSA", "RUOLO"]
+      },
+      {
+        "theme": "Parole che possono essere del mare o dell'edilizia",
+        "words": ["PONTE", "BANCHINA", "PILONE", "TRAVE"]
+      },
+      {
+        "theme": "Parole che possono essere alimenti o colori",
+        "words": ["SALMONE", "CREMA", "NOCCIOLA", "OLIVA"]
+      },
+      {
+        "theme": "Parole che possono essere del gioco o della guerra",
+        "words": ["MOSSA", "STRATEGIA", "ATTACCO", "DIFESA"]
+      }
+    ]
+  },
+  {
+    "gameId": 10,
+    "groups": [
+      {
+        "theme": "Parole che possono essere religiose, economiche o quotidiane",
+        "words": ["BOLLA", "MESSA", "CREDITO", "RATA"]
+      },
+      {
+        "theme": "Parole che possono essere di geografia o di potere",
+        "words": ["STATO", "CONFINE", "REGIONE", "CAPITALE"]
+      },
+      {
+        "theme": "Parole che possono essere fisiche o figurate",
+        "words": ["PESO", "CARICA", "FORZA", "PRESSIONE"]
+      },
+      {
+        "theme": "Parole che possono essere del linguaggio o della tecnica",
+        "words": ["ACCENTO", "TONO", "SEGNO", "PUNTO"]
+      }
+    ]
+  },
+{
+    "gameId": 11,
+    "groups": [
+      {
+        "theme": "Colori",
+        "words": ["NERO", "BIANCO", "VIOLA", "ARANCIONE"]
+      },
+      {
+        "theme": "Animali della fattoria",
+        "words": ["MUCCA", "CAVALLO", "MAIALE", "GALLINA"]
+      },
+      {
+        "theme": "Giorni della settimana",
+        "words": ["LUNEDÌ", "MARTEDÌ", "MERCOLEDÌ", "GIOVEDÌ"]
+      },
+      {
+        "theme": "Oggetti di scuola",
+        "words": ["PENNA", "MATITA", "QUADERNO", "GOMMA"]
+      }
+    ]
+  },
+  {
+    "gameId": 12,
+    "groups": [
+      {
+        "theme": "Città italiane",
+        "words": ["MILANO", "TORINO", "NAPOLI", "PALERMO"]
+      },
+      {
+        "theme": "Verdure",
+        "words": ["CAROTA", "ZUCCHINA", "PATATA", "CIPOLLA"]
+      },
+      {
+        "theme": "Mestieri",
+        "words": ["IDRAULICO", "FABBRO", "MAESTRO", "FARMACISTA"]
+      },
+      {
+        "theme": "Elementi della cucina",
+        "words": ["FORNO", "PADELLA", "PIATTO", "MESTOLO"]
+      }
+    ]
+  },
+  {
+    "gameId": 13,
+    "groups": [
+      {
+        "theme": "Elementi del cielo",
+        "words": ["NUVOLA", "SOLE", "LUNA", "STELLA"]
+      },
+      {
+        "theme": "Mezzi di trasporto",
+        "words": ["AEREO", "TRAM", "METRO", "MOTO"]
+      },
+      {
+        "theme": "Dolci italiani",
+        "words": ["TIRAMISÙ", "BABÀ", "CROSTATA", "ZEPPOLA"]
+      },
+      {
+        "theme": "Materiali",
+        "words": ["LEGNO", "VETRO", "PLASTICA", "CARTA"]
+      }
+    ]
+  },
+  {
+    "gameId": 14,
+    "groups": [
+      {
+        "theme": "Strumenti da ufficio",
+        "words": ["GRAFFETTA", "TIMBRO", "RIGHELLO", "EVIDENZIATORE"]
+      },
+      {
+        "theme": "Pesci",
+        "words": ["TONNO", "SALMONE", "TROTA", "MERLUZZO"]
+      },
+      {
+        "theme": "Stagioni e clima",
+        "words": ["INVERNO", "ESTATE", "PIOGGIA", "VENTO"]
+      },
+      {
+        "theme": "Parti dell'albero",
+        "words": ["TRONCO", "RAMO", "FOGLIA", "RADICE"]
+      }
+    ]
+  },
+  {
+    "gameId": 15,
+    "groups": [
+      {
+        "theme": "Parole che possono essere musicali o di apertura",
+        "words": ["CHIAVE", "TONO", "SCALA", "NOTA"]
+      },
+      {
+        "theme": "Parole che possono essere del fiume o della strada",
+        "words": ["CORSO", "PONTE", "ARGINE", "SBARRA"]
+      },
+      {
+        "theme": "Parole che possono essere del viso o della montagna",
+        "words": ["FRONTE", "NASO", "BOCCA", "CRESTA"]
+      },
+      {
+        "theme": "Parole che possono essere del fuoco o della finanza",
+        "words": ["SCINTILLA", "FIAMMA", "CROLLO", "BOLLA"]
+      }
+    ]
+  },
+  {
+    "gameId": 16,
+    "groups": [
+      {
+        "theme": "Parole che possono essere d'acqua o di energia",
+        "words": ["CORRENTE", "ONDA", "SCARICA", "FLUSSO"]
+      },
+      {
+        "theme": "Parole che possono essere della voce o del colore",
+        "words": ["TONO", "TIMBRO", "SFUMATURA", "ACCENTO"]
+      },
+      {
+        "theme": "Parole che possono essere del libro o dell'amministrazione",
+        "words": ["CAPITOLO", "SEZIONE", "INDICE", "REGISTRO"]
+      },
+      {
+        "theme": "Parole che possono essere del gioco o della politica",
+        "words": ["MOSSA", "PARTITA", "CAMPO", "LISTA"]
+      }
+    ]
+  },
+  {
+    "gameId": 17,
+    "groups": [
+      {
+        "theme": "Frutti rossi",
+        "words": ["FRAGOLA", "CILIEGIA", "LAMPONE", "MIRTILLO"]
+      },
+      {
+        "theme": "Oggetti del bagno",
+        "words": ["SAPONE", "ASCIUGAMANO", "SPAZZOLINO", "SPECCHIO"]
+      },
+      {
+        "theme": "Monti famosi",
+        "words": ["ETNA", "VESUVIO", "MONVISO", "GRAN SASSO"]
+      },
+      {
+        "theme": "Azioni del computer",
+        "words": ["SALVARE", "STAMPARE", "COPIARE", "INCOLLARE"]
+      }
+    ]
+  },
+  {
+    "gameId": 18,
+    "groups": [
+      {
+        "theme": "Parole che possono essere del corpo o di una sedia",
+        "words": ["GAMBA", "SCHIENA", "BRACCIO", "SPALLA"]
+      },
+      {
+        "theme": "Parole che possono essere di carta o geografiche",
+        "words": ["CARTA", "MAPPA", "PIEGA", "BORDO"]
+      },
+      {
+        "theme": "Parole che possono essere di teatro o del lavoro",
+        "words": ["RUOLO", "SCENA", "ATTO", "COMPARSA"]
+      },
+      {
+        "theme": "Parole che possono essere di cucina o di meccanica",
+        "words": ["FRUSTA", "LAMA", "MOLLA", "PINZA"]
+      }
+    ]
+  },
+  {
+    "gameId": 19,
+    "groups": [
+      {
+        "theme": "Bevande calde",
+        "words": ["CAFFÈ", "TISANA", "CAPPUCCINO", "CIOCCOLATA"]
+      },
+      {
+        "theme": "Sport con la palla",
+        "words": ["BASKET", "PALLAVOLO", "PALLAMANO", "BASEBALL"]
+      },
+      {
+        "theme": "Parti della bicicletta",
+        "words": ["SELLA", "PEDALE", "CATENA", "MANUBRIO"]
+      },
+      {
+        "theme": "Insetti",
+        "words": ["APE", "MOSCA", "VESPA", "FORMICA"]
+      }
+    ]
+  },
+  {
+    "gameId": 20,
+    "groups": [
+      {
+        "theme": "Parole che possono essere religiose o editoriali",
+        "words": ["MESSA", "VOLUME", "EDIZIONE", "COLLANA"]
+      },
+      {
+        "theme": "Parole che possono essere della banca o della scuola",
+        "words": ["SPORTELLO", "BANCO", "REGISTRO", "CREDITO"]
+      },
+      {
+        "theme": "Parole che possono essere del cielo o dello spettacolo",
+        "words": ["STELLA", "LUNA", "COMETA", "LUCE"]
+      },
+      {
+        "theme": "Parole che possono essere fisiche o figurate",
+        "words": ["PESO", "FORZA", "PRESSIONE", "CARICA"]
+      }
+    ]
+  },
+  {
+    "gameId": 21,
+    "groups": [
+      {
+        "theme": "Formaggi",
+        "words": ["PECORINO", "RICOTTA", "GORGONZOLA", "ASIAGO"]
+      },
+      {
+        "theme": "Elementi del giardino",
+        "words": ["VASO", "SIEPE", "RASTRELLO", "SEME"]
+      },
+      {
+        "theme": "Fenomeni meteo",
+        "words": ["NEBBIA", "GRANDINE", "TUONO", "FULMINE"]
+      },
+      {
+        "theme": "Attrezzi",
+        "words": ["MARTELLO", "CACCIAVITE", "SEGA", "TRAPANO"]
+      }
+    ]
+  },
+  {
+    "gameId": 22,
+    "groups": [
+      {
+        "theme": "Parole che possono essere parti del libro o del corpo",
+        "words": ["COSTA", "DORSO", "INDICE", "TESTA"]
+      },
+      {
+        "theme": "Parole che possono essere del porto o del computer",
+        "words": ["PORTA", "RETE", "NODO", "BANCHINA"]
+      },
+      {
+        "theme": "Parole che possono essere della tavola o del disegno",
+        "words": ["PIATTO", "LINEA", "PUNTO", "TRATTO"]
+      },
+      {
+        "theme": "Parole che possono essere della guerra o del gioco",
+        "words": ["ATTACCO", "DIFESA", "STRATEGIA", "MOSSA"]
+      }
+    ]
+  },
+  {
+    "gameId": 23,
+    "groups": [
+      {
+        "theme": "Capitali del mondo",
+        "words": ["LONDRA", "BERLINO", "TOKYO", "LISBONA"]
+      },
+      {
+        "theme": "Oggetti elettronici",
+        "words": ["TABLET", "MODEM", "MOUSE", "MONITOR"]
+      },
+      {
+        "theme": "Fiumi italiani",
+        "words": ["PO", "ARNO", "ADIGE", "TEVERE"]
+      },
+      {
+        "theme": "Legumi",
+        "words": ["FAGIOLO", "LENTICCHIA", "CECE", "PISELLO"]
+      }
+    ]
+  },
+  {
+    "gameId": 24,
+    "groups": [
+      {
+        "theme": "Parole che possono essere del denaro o dell'elettricità",
+        "words": ["CARICA", "SCARICA", "CORRENTE", "SALDO"]
+      },
+      {
+        "theme": "Parole che possono essere del viso o di un paesaggio",
+        "words": ["OCCHIO", "BOCCA", "FRONTE", "PROFILO"]
+      },
+      {
+        "theme": "Parole che possono essere del vestito o dell'architettura",
+        "words": ["COLLO", "MANICA", "PIEGA", "TAGLIO"]
+      },
+      {
+        "theme": "Parole che possono essere da ufficio o di tribunale",
+        "words": ["FASCICOLO", "ATTO", "NOTA", "VERBALE"]
+      }
+    ]
+  },
+  {
+    "gameId": 25,
+    "groups": [
+      {
+        "theme": "Strumenti a corda",
+        "words": ["CHITARRA", "ARPA", "VIOLA", "CONTRABBASSO"]
+      },
+      {
+        "theme": "Elementi del panificio",
+        "words": ["FARINA", "LIEVITO", "IMPASTO", "FORNO"]
+      },
+      {
+        "theme": "Uccelli",
+        "words": ["AQUILA", "MERLO", "GABBIANO", "PASSERO"]
+      },
+      {
+        "theme": "Parole del campeggio",
+        "words": ["TENDA", "SACCO", "TORCIA", "PICCHETTO"]
+      }
+    ]
+  },
+  {
+    "gameId": 26,
+    "groups": [
+      {
+        "theme": "Parole che possono essere della scuola o della musica",
+        "words": ["NOTA", "REGISTRO", "LEZIONE", "RITMO"]
+      },
+      {
+        "theme": "Parole che possono essere del mare o del mercato",
+        "words": ["ONDA", "SCAMBIO", "PORTO", "BANCHINA"]
+      },
+      {
+        "theme": "Parole che possono essere del corpo o della geografia",
+        "words": ["LINGUA", "COLLO", "COSTA", "BRACCIO"]
+      },
+      {
+        "theme": "Parole che possono essere di cucina o di matematica",
+        "words": ["SERIE", "FETTA", "ANGOLO", "LATO"]
+      }
+    ]
+  },
+  {
+    "gameId": 27,
+    "groups": [
+      {
+        "theme": "Oggetti del soggiorno",
+        "words": ["DIVANO", "LAMPADA", "TAPPETO", "TELECOMANDO"]
+      },
+      {
+        "theme": "Pesci d'acqua dolce",
+        "words": ["CARPA", "LUCCIO", "PERSICO", "TINCA"]
+      },
+      {
+        "theme": "Parole del calcio",
+        "words": ["RIGORE", "PORTIERE", "CROSS", "FUORIGIOCO"]
+      },
+      {
+        "theme": "Metodi di pagamento",
+        "words": ["CONTANTI", "BONIFICO", "ASSEGNO", "CARTA"]
+      }
+    ]
+  },
+  {
+    "gameId": 28,
+    "groups": [
+      {
+        "theme": "Parole che possono essere del cielo o della politica",
+        "words": ["STELLA", "LISTA", "CAMPO", "PARTITO"]
+      },
+      {
+        "theme": "Parole che possono essere del libro o del giornale",
+        "words": ["TITOLO", "COLONNA", "ARTICOLO", "EDIZIONE"]
+      },
+      {
+        "theme": "Parole che possono essere del viaggio o del computer",
+        "words": ["PORTALE", "ACCESSO", "RETE", "PERCORSO"]
+      },
+      {
+        "theme": "Parole che possono essere del suono o del carattere",
+        "words": ["TONO", "ACCENTO", "VOCE", "TIMBRO"]
+      }
+    ]
+  },
+  {
+    "gameId": 29,
+    "groups": [
+      {
+        "theme": "Frutti tropicali",
+        "words": ["MANGO", "PAPAYA", "ANANAS", "COCCO"]
+      },
+      {
+        "theme": "Parole della montagna",
+        "words": ["VETTA", "RIFUGIO", "SENTIERO", "CREPACCIO"]
+      },
+      {
+        "theme": "Indumenti",
+        "words": ["GIACCA", "CAMICIA", "GONNA", "SCIARPA"]
+      },
+      {
+        "theme": "Oggetti da scrivania",
+        "words": ["AGENDA", "CALCOLATRICE", "BLOCCO", "PENNARELLO"]
+      }
+    ]
+  },
+  {
+    "gameId": 30,
+    "groups": [
+      {
+        "theme": "Parole che possono essere della finanza o della religione",
+        "words": ["BOLLA", "CREDITO", "RATA", "MESSA"]
+      },
+      {
+        "theme": "Parole che possono essere della città o del corpo",
+        "words": ["PIAZZA", "VENA", "CORSO", "SPALLA"]
+      },
+      {
+        "theme": "Parole che possono essere della grammatica o della tecnica",
+        "words": ["PUNTO", "SEGNO", "ACCENTO", "TRATTO"]
+      },
+      {
+        "theme": "Parole che possono essere del teatro o della politica",
+        "words": ["SCENA", "ATTO", "RUOLO", "LISTA"]
+      }
+    ]
+  },
+{
+    "gameId": 31,
+    "groups": [
+      {
+        "theme": "Colori",
+        "words": ["AZZURRO", "ROSA", "MARRONE", "GRIGIO"]
+      },
+      {
+        "theme": "Animali del bosco",
+        "words": ["CERVO", "VOLPE", "RICCIO", "TASSO"]
+      },
+      {
+        "theme": "Mesi estivi e autunnali",
+        "words": ["GIUGNO", "AGOSTO", "SETTEMBRE", "NOVEMBRE"]
+      },
+      {
+        "theme": "Oggetti da cucina",
+        "words": ["CUCCHIAIO", "FORCHETTA", "TAZZA", "TAGLIERE"]
+      }
+    ]
+  },
+  {
+    "gameId":  32,
+    "groups": [
+      {
+        "theme": "Città europee",
+        "words": ["VIENNA", "PRAGA", "DUBLINO", "OSLO"]
+      },
+      {
+        "theme": "Fiori",
+        "words": ["MARGHERITA", "GAROFANO", "GIRASOLE", "ORTENSIA"]
+      },
+      {
+        "theme": "Strumenti musicali a fiato",
+        "words": ["OBOE", "CLARINETTO", "SAX", "TUBA"]
+      },
+      {
+        "theme": "Sport invernali",
+        "words": ["SCI", "SLITTINO", "CURLING", "SNOWBOARD"]
+      }
+    ]
+  },
+  {
+    "gameId": 33,
+    "groups": [
+      {
+        "theme": "Dolci da colazione",
+        "words": ["CORNETTO", "CIAMBELLA", "PLUMCAKE", "MUFFIN"]
+      },
+      {
+        "theme": "Oggetti del mare",
+        "words": ["ANCORA", "VELA", "BOA", "TIMONE"]
+      },
+      {
+        "theme": "Parti della casa",
+        "words": ["BALCONE", "CORRIDOIO", "CANTINA", "GARAGE"]
+      },
+      {
+        "theme": "Materiali da costruzione",
+        "words": ["CEMENTO", "MATTONE", "ACCIAIO", "GESSO"]
+      }
+    ]
+  },
+  {
+    "gameId": 34,
+    "groups": [
+      {
+        "theme": "Professioni artistiche",
+        "words": ["ATTORE", "REGISTA", "SCULTORE", "BALLERINO"]
+      },
+      {
+        "theme": "Frutti secchi",
+        "words": ["NOCE", "MANDORLA", "PISTACCHIO", "NOCCIOLA"]
+      },
+      {
+        "theme": "Oggetti da viaggio",
+        "words": ["VALIGIA", "PASSAPORTO", "BIGLIETTO", "ZAINO"]
+      },
+      {
+        "theme": "Elementi del giardino",
+        "words": ["AIUOLA", "FONTANA", "PANCHINA", "CESOIA"]
+      }
+    ]
+  },
+  {
+    "gameId": 35,
+    "groups": [
+      {
+        "theme": "Parole che possono essere del libro o della strada",
+        "words": ["VOLUME", "CORSO", "INDICE", "CAPITOLO"]
+      },
+      {
+        "theme": "Parole che possono essere del corpo o della geografia",
+        "words": ["COSTA", "SPALLA", "COLLO", "LINGUA"]
+      },
+      {
+        "theme": "Parole che possono essere della musica o dell'orologio",
+        "words": ["TEMPO", "RITMO", "BATTUTA", "SCATTO"]
+      },
+      {
+        "theme": "Parole che possono essere della finanza o del sapone",
+        "words": ["BOLLA", "SCHIUMA", "SCOPPIO", "CROLLO"]
+      }
+    ]
+  },
+  {
+    "gameId": 36,
+    "groups": [
+      {
+        "theme": "Parole che possono essere della scuola o del tribunale",
+        "words": ["REGISTRO", "VERBALE", "ATTO", "NOTA"]
+      },
+      {
+        "theme": "Parole che possono essere del mare o del computer",
+        "words": ["PORTA", "RETE", "NODO", "ACCESSO"]
+      },
+      {
+        "theme": "Parole che possono essere del viso o dell'architettura",
+        "words": ["PROFILO", "FRONTE", "BOCCA", "OCCHIO"]
+      },
+      {
+        "theme": "Parole che possono essere del gioco o della politica",
+        "words": ["LISTA", "CAMPO", "PARTITA", "MOSSA"]
+      }
+    ]
+  },
+  {
+    "gameId": 37,
+    "groups": [
+      {
+        "theme": "Bevande fredde",
+        "words": ["LIMONATA", "ARANCIATA", "COLA", "SPREMUTA"]
+      },
+      {
+        "theme": "Animali acquatici",
+        "words": ["DELFINO", "BALENA", "MEDUSA", "POLPO"]
+      },
+      {
+        "theme": "Oggetti d'ufficio",
+        "words": ["STAMPANTE", "PENNARELLO", "CARTELLINA", "SPILLATRICE"]
+      },
+      {
+        "theme": "Parti dell'automobile",
+        "words": ["VOLANTE", "FRENO", "MOTORE", "FANALE"]
+      }
+    ]
+  },
+  {
+    "gameId":38,
+    "groups": [
+      {
+        "theme": "Capitali italiane di regione",
+        "words": ["BOLOGNA", "FIRENZE", "BARI", "CAGLIARI"]
+      },
+      {
+        "theme": "Legumi",
+        "words": ["SOIA", "FAVA", "LUPINO", "BORLOTTO"]
+      },
+      {
+        "theme": "Parole del cinema",
+        "words": ["CIAK", "TRAMA", "SCENEGGIATURA", "INQUADRATURA"]
+      },
+      {
+        "theme": "Elementi del bagno",
+        "words": ["DOCCIA", "LAVANDINO", "ACCAPPATOIO", "DETERSIVO"]
+      }
+    ]
+  },
+  {
+    "gameId": 39,
+    "groups": [
+      {
+        "theme": "Parole che possono essere del corpo o di un mobile",
+        "words": ["GAMBA", "SCHIENA", "BRACCIO", "PIEDE"]
+      },
+      {
+        "theme": "Parole che possono essere del disegno o della geometria",
+        "words": ["LINEA", "PUNTO", "ANGOLO", "LATO"]
+      },
+      {
+        "theme": "Parole che possono essere del suono o del linguaggio",
+        "words": ["ACCENTO", "TONO", "VOCE", "TIMBRO"]
+      },
+      {
+        "theme": "Parole che possono essere della banca o della chiesa",
+        "words": ["CREDITO", "RATA", "MESSA", "BANCO"]
+      }
+    ]
+  },
+  {
+    "gameId": 40,
+    "groups": [
+      {
+        "theme": "Parole che possono essere del teatro o della vita pubblica",
+        "words": ["SCENA", "RUOLO", "ATTO", "COMPARSA"]
+      },
+      {
+        "theme": "Parole che possono essere dell'elettricità o del denaro",
+        "words": ["CORRENTE", "CARICA", "SCARICA", "SALDO"]
+      },
+      {
+        "theme": "Parole che possono essere del vestito o del foglio",
+        "words": ["PIEGA", "TAGLIO", "BORDO", "TRAMA"]
+      },
+      {
+        "theme": "Parole che possono essere della montagna o del volto",
+        "words": ["CRESTA", "FRONTE", "PROFILO", "BOCCA"]
+      }
+    ]
+  },
+  {
+    "gameId": 41,
+    "groups": [
+      {
+        "theme": "Frutti agrumati",
+        "words": ["ARANCIA", "LIMONE", "MANDARINO", "POMPELMO"]
+      },
+      {
+        "theme": "Uccelli",
+        "words": ["FALCO", "GUFO", "CIGNO", "AIRONE"]
+      },
+      {
+        "theme": "Oggetti della camera da letto",
+        "words": ["CUSCINO", "LENZUOLO", "COMODINO", "ARMADIO"]
+      },
+      {
+        "theme": "Verbi di percezione",
+        "words": ["VEDERE", "SENTIRE", "TOCCARE", "ANNUSARE"]
+      }
+    ]
+  },
+  {
+    "gameId": 42,
+    "groups": [
+      {
+        "theme": "Paesi europei",
+        "words": ["ITALIA", "SPAGNA", "GRECIA", "SVEZIA"]
+      },
+      {
+        "theme": "Dolci al cucchiaio",
+        "words": ["BUDINO", "PANNA COTTA", "MOUSSE", "ZABAIONE"]
+      },
+      {
+        "theme": "Oggetti del campeggio",
+        "words": ["BORRACCIA", "BUSSOLA", "AMACA", "FORNELLO"]
+      },
+      {
+        "theme": "Attrezzi da lavoro",
+        "words": ["TENAGLIA", "BADILE", "LIVELLA", "SCALPELLO"]
+      }
+    ]
+  },
+  {
+    "gameId": 43,
+    "groups": [
+      {
+        "theme": "Parole che possono essere del porto o della finanza",
+        "words": ["BANCHINA", "SCAMBIO", "PORTO", "VALORE"]
+      },
+      {
+        "theme": "Parole che possono essere del libro o del giornale",
+        "words": ["ARTICOLO", "TITOLO", "COLONNA", "EDIZIONE"]
+      },
+      {
+        "theme": "Parole che possono essere del corpo o della grammatica",
+        "words": ["LINGUA", "ACCENTO", "PUNTO", "SEGNO"]
+      },
+      {
+        "theme": "Parole che possono essere della cucina o dell'officina",
+        "words": ["LAMA", "PINZA", "TAGLIO", "FRUSTA"]
+      }
+    ]
+  },
+  {
+    "gameId": 44,
+    "groups": [
+      {
+        "theme": "Parole che possono essere del mare o della città",
+        "words": ["PORTO", "PONTE", "CORSO", "BANCHINA"]
+      },
+      {
+        "theme": "Parole che possono essere del cielo o dello spettacolo",
+        "words": ["STELLA", "LUNA", "LUCE", "COMETA"]
+      },
+      {
+        "theme": "Parole che possono essere del carattere o della musica",
+        "words": ["TONO", "TEMPO", "RITMO", "ACCENTO"]
+      },
+      {
+        "theme": "Parole che possono essere fisiche o figurate",
+        "words": ["PESO", "FORZA", "PRESSIONE", "CARICA"]
+      }
+    ]
+  },
+  {
+    "gameId": 45,
+    "groups": [
+      {
+        "theme": "Formaggi italiani",
+        "words": ["PARMIGIANO", "TALEGGIO", "SCAMORZA", "PROVOLA"]
+      },
+      {
+        "theme": "Elementi del bosco",
+        "words": ["FUNGO", "MUSCHIO", "RUSCELLO", "GHIANDA"]
+      },
+      {
+        "theme": "Oggetti tecnologici",
+        "words": ["TASTIERA", "ROUTER", "CUFFIE", "WEBCAM"]
+      },
+      {
+        "theme": "Sport di combattimento",
+        "words": ["BOXE", "JUDO", "KARATE", "SCHERMA"]
+      }
+    ]
+  },
+  {
+    "gameId": 46,
+    "groups": [
+      {
+        "theme": "Frutti tropicali",
+        "words": ["KIWI", "MARACUJA", "LITCHI", "BANANA"]
+      },
+      {
+        "theme": "Oggetti del salotto",
+        "words": ["POLTRONA", "LIBRERIA", "VASO", "QUADRO"]
+      },
+      {
+        "theme": "Elementi della montagna",
+        "words": ["PENDIO", "VETTA", "PASSO", "GHIACCIAIO"]
+      },
+      {
+        "theme": "Parole della posta",
+        "words": ["BOLLO", "BUSTA", "FRANCOBOLLO", "PACCO"]
+      }
+    ]
+  },
+  {
+    "gameId": 47,
+    "groups": [
+      {
+        "theme": "Parole che possono essere del gioco o della guerra",
+        "words": ["ATTACCO", "DIFESA", "STRATEGIA", "AVANZATA"]
+      },
+      {
+        "theme": "Parole che possono essere del viso o del paesaggio",
+        "words": ["PROFILO", "FRONTE", "BOCCA", "OCCHIO"]
+      },
+      {
+        "theme": "Parole che possono essere della banca o della scuola",
+        "words": ["SPORTELLO", "REGISTRO", "CREDITO", "BANCO"]
+      },
+      {
+        "theme": "Parole che possono essere del computer o del viaggio",
+        "words": ["RETE", "PERCORSO", "ACCESSO", "PORTALE"]
+      }
+    ]
+  },
+  {
+    "gameId": 48,
+    "groups": [
+      {
+        "theme": "Parole che possono essere religiose o finanziarie",
+        "words": ["BOLLA", "CREDITO", "RATA", "MESSA"]
+      },
+      {
+        "theme": "Parole che possono essere del corpo o dell'abbigliamento",
+        "words": ["COLLO", "MANICA", "SPALLA", "PIEDE"]
+      },
+      {
+        "theme": "Parole che possono essere della scrittura o della geometria",
+        "words": ["PUNTO", "LINEA", "TRATTO", "ANGOLO"]
+      },
+      {
+        "theme": "Parole che possono essere del teatro o della politica",
+        "words": ["SCENA", "ATTO", "LISTA", "RUOLO"]
+      }
+    ]
+  },
+  {
+    "gameId": 49,
+    "groups": [
+      {
+        "theme": "Oggetti da spiaggia",
+        "words": ["OMBRELLONE", "PALETTA", "SECCHIELLO", "SDRAIO"]
+      },
+      {
+        "theme": "Pesci",
+        "words": ["ORATA", "SARDINA", "SOGLIOLA", "SGOMBRO"]
+      },
+      {
+        "theme": "Elementi del supermercato",
+        "words": ["CORSIA", "CARRELLO", "SCAFFALE", "CASSIERE"]
+      },
+      {
+        "theme": "Tipi di pane",
+        "words": ["ROSETTA", "FILONE", "FOCACCIA", "GRISSINO"]
+      }
+    ]
+  },
+  {
+    "gameId": 50,
+    "groups": [
+      {
+        "theme": "Parole che possono essere del linguaggio o della tecnica",
+        "words": ["SEGNO", "ACCENTO", "PUNTO", "TONO"]
+      },
+      {
+        "theme": "Parole che possono essere del porto o dell'edilizia",
+        "words": ["PONTE", "PILONE", "TRAVE", "BANCHINA"]
+      },
+      {
+        "theme": "Parole che possono essere del denaro o dell'elettricità",
+        "words": ["SALDO", "CORRENTE", "CARICA", "SCARICA"]
+      },
+      {
+        "theme": "Parole che possono essere del cielo o della fama",
+        "words": ["STELLA", "LUCE", "COMETA", "LUNA"]
+      }
+    ]
+  },
+  {
+    "gameId": 51,
+    "groups": [
+      {
+        "theme": "Rioni",
+        "words": ["CENTRO", "GORINA", "CASINA", "PIETRAIA"]
+      },
+      {
+        "theme": "Giochi della piazza",
+        "words": ["Fune", "Abetella", "Carretto", "Gioco dell'acqua"]
+      },
+      {
+        "theme": "Sfilate del centro",
+        "words": ["Cowboy", "Monopoly", "IL SOGNO", "Giappone"]
+      },
+      {
+        "theme": "Oggetti della piazza",
+        "words": ["Piolino", "Pedana", "Rocchi Machine", "jolly"]
+      }
+    ]
+  }
+]
